@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\S5406SA\\source\\repos\\Practise\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D0759E-855F-4304-857E-E2FBD4E63680}|Practise\\Practise.csproj|c:\\users\\s5406sa\\source\\repos\\practise\\practise\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D0759E-855F-4304-857E-E2FBD4E63680}|Practise\\Practise.csproj|solutionrelative:practise\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D0759E-855F-4304-857E-E2FBD4E63680}|Practise\\Practise.csproj|c:\\users\\s5406sa\\source\\repos\\practise\\practise\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D0759E-855F-4304-857E-E2FBD4E63680}|Practise\\Practise.csproj|solutionrelative:practise\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D0759E-855F-4304-857E-E2FBD4E63680}|Practise\\Practise.csproj|c:\\users\\s5406sa\\source\\repos\\practise\\practise\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D0759E-855F-4304-857E-E2FBD4E63680}|Practise\\Practise.csproj|solutionrelative:practise\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D0759E-855F-4304-857E-E2FBD4E63680}|Practise\\Practise.csproj|c:\\users\\s5406sa\\source\\repos\\practise\\practise\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D0759E-855F-4304-857E-E2FBD4E63680}|Practise\\Practise.csproj|solutionrelative:practise\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D0759E-855F-4304-857E-E2FBD4E63680}|Practise\\Practise.csproj|c:\\users\\s5406sa\\source\\repos\\practise\\practise\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D0759E-855F-4304-857E-E2FBD4E63680}|Practise\\Practise.csproj|solutionrelative:practise\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D0759E-855F-4304-857E-E2FBD4E63680}|Practise\\Practise.csproj|c:\\users\\s5406sa\\source\\repos\\practise\\practise\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D0759E-855F-4304-857E-E2FBD4E63680}|Practise\\Practise.csproj|solutionrelative:practise\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D0759E-855F-4304-857E-E2FBD4E63680}|Practise\\Practise.csproj|c:\\users\\s5406sa\\source\\repos\\practise\\practise\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D0759E-855F-4304-857E-E2FBD4E63680}|Practise\\Practise.csproj|solutionrelative:practise\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\S5406SA\\source\\repos\\Practise\\Practise\\Services\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "Practise\\Services\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\S5406SA\\source\\repos\\Practise\\Practise\\Services\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "Practise\\Services\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T07:52:53.649Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\S5406SA\\source\\repos\\Practise\\Practise\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Practise\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\S5406SA\\source\\repos\\Practise\\Practise\\Services\\ProductService.cs",
+              "RelativeToolTip": "Practise\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T08:42:51.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\S5406SA\\source\\repos\\Practise\\Practise\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Practise\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\S5406SA\\source\\repos\\Practise\\Practise\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Practise\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T08:36:06.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\S5406SA\\source\\repos\\Practise\\Practise\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Practise\\Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\S5406SA\\source\\repos\\Practise\\Practise\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "Practise\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T07:50:34.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\S5406SA\\source\\repos\\Practise\\Practise\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Practise\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\S5406SA\\source\\repos\\Practise\\Practise\\Models\\Product.cs",
+              "RelativeToolTip": "Practise\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T07:49:44.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\S5406SA\\source\\repos\\Practise\\Practise\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Practise\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\S5406SA\\source\\repos\\Practise\\Practise\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Practise\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T07:49:16.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\S5406SA\\source\\repos\\Practise\\Practise\\Program.cs",
+              "RelativeDocumentMoniker": "Practise\\Program.cs",
+              "ToolTip": "C:\\Users\\S5406SA\\source\\repos\\Practise\\Practise\\Program.cs",
+              "RelativeToolTip": "Practise\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T07:46:55.236Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

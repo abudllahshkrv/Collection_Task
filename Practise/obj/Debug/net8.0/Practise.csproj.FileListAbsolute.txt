@@ -1,0 +1,14 @@
+C:\Users\S5406SA\source\repos\Practise\Practise\obj\Debug\net8.0\Practise.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\S5406SA\source\repos\Practise\Practise\obj\Debug\net8.0\Practise.AssemblyInfoInputs.cache
+C:\Users\S5406SA\source\repos\Practise\Practise\obj\Debug\net8.0\Practise.AssemblyInfo.cs
+C:\Users\S5406SA\source\repos\Practise\Practise\obj\Debug\net8.0\Practise.csproj.CoreCompileInputs.cache
+C:\Users\S5406SA\source\repos\Practise\Practise\bin\Debug\net8.0\Practise.exe
+C:\Users\S5406SA\source\repos\Practise\Practise\bin\Debug\net8.0\Practise.deps.json
+C:\Users\S5406SA\source\repos\Practise\Practise\bin\Debug\net8.0\Practise.runtimeconfig.json
+C:\Users\S5406SA\source\repos\Practise\Practise\bin\Debug\net8.0\Practise.dll
+C:\Users\S5406SA\source\repos\Practise\Practise\bin\Debug\net8.0\Practise.pdb
+C:\Users\S5406SA\source\repos\Practise\Practise\obj\Debug\net8.0\Practise.dll
+C:\Users\S5406SA\source\repos\Practise\Practise\obj\Debug\net8.0\refint\Practise.dll
+C:\Users\S5406SA\source\repos\Practise\Practise\obj\Debug\net8.0\Practise.pdb
+C:\Users\S5406SA\source\repos\Practise\Practise\obj\Debug\net8.0\Practise.genruntimeconfig.cache
+C:\Users\S5406SA\source\repos\Practise\Practise\obj\Debug\net8.0\ref\Practise.dll
